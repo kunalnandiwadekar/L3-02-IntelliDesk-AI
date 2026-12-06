@@ -1,5 +1,15 @@
 # IntelliDesk AI — Business Automation Assistant
 
+## 🌐 Live Demo
+
+- [Launch IntelliDesk AI](https://kunal-intellidesk.streamlit.app/)
+- [FastAPI Swagger Documentation](https://kunal-intellidesk-api.onrender.com/docs)
+- [Backend Health Status](https://kunal-intellidesk-api.onrender.com/health)
+
+Note: The application uses free cloud hosting.
+The initial request may take longer due to cold starts.
+Use sample data only, as task history is shared.
+
 **Task ID:** L3-02
 
 ## Project Overview
